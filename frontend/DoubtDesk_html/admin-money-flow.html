@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Flow - DoubtDesk</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <a href="index.html">
+                    <img src="../assets/logo.png" alt="DoubtDesk logo" width="40" height="40">
+                    <span>DoubtDesk</span>
+                </a>
+            </div>
+            <div>
+                <a href="admin-dashboard.html">Dashboard</a>
+                <a href="admin-profile.html">Profile</a>
+                <a href="index.html">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <!-- Revenue Section -->
+            <div style="border: 1px solid #ccc; border-radius: 8px; padding: 24px; margin-bottom: 24px;">
+                <h2>💰 Total Revenue</h2>
+                <table border="1" style="width: 100%; overflow-x: auto;">
+                    <thead>
+                        <tr>
+                            <th>Course Name</th>
+                            <th>Student Name</th>
+                            <th>Student Email</th>
+                            <th>Amount</th>
+                            <th>Payment Method</th>
+                            <th>Transaction ID</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HSC Physics</td>
+                            <td>Ahmed Hassan</td>
+                            <td>student@demo.com</td>
+                            <td>3000 BDT</td>
+                            <td>Bkash</td>
+                            <td><code>TXN123456</code></td>
+                            <td>15-04-2026</td>
+                        </tr>
+                        <tr>
+                            <td>SSC Math</td>
+                            <td>Saira Ahmed</td>
+                            <td>saira@demo.com</td>
+                            <td>2500 BDT</td>
+                            <td>Nagad</td>
+                            <td><code>TXN123457</code></td>
+                            <td>14-04-2026</td>
+                        </tr>
+                        <tr>
+                            <td colspan="7" style="text-align: center; padding: 20px; color: #999;">More transactions...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Revenue Summary -->
+            <div style="border: 1px solid #ccc; border-radius: 8px; padding: 24px; margin-bottom: 24px;">
+                <h2>📊 Revenue Summary</h2>
+                <table border="1" style="width: 100%;">
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Total Enrollments</td>
+                            <td>25</td>
+                        </tr>
+                        <tr>
+                            <td>Total Revenue Collected</td>
+                            <td>75,000 BDT</td>
+                        </tr>
+                        <tr>
+                            <td>Total Transactions</td>
+                            <td>15</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Expenses Section -->
+            <div style="border: 1px solid #ccc; border-radius: 8px; padding: 24px; border-top: 4px solid #ef4444;">
+                <h2 style="color: #ef4444;">💸 Total Cost</h2>
+                <table border="1" style="width: 100%; margin-bottom: 24px;">
+                    <thead>
+                        <tr>
+                            <th>Payment Description</th>
+                            <th>Amount</th>
+                            <th>Payment Date</th>
+                            <th>Payment Method</th>
+                            <th>Transaction ID</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Teacher Salary - March</td>
+                            <td>15000 BDT</td>
+                            <td>01-04-2026</td>
+                            <td>Bank Transfer</td>
+                            <td><code>EXP001</code></td>
+                        </tr>
+                        <tr>
+                            <td>Server Maintenance</td>
+                            <td>5000 BDT</td>
+                            <td>10-04-2026</td>
+                            <td>Bank Transfer</td>
+                            <td><code>EXP002</code></td>
+                        </tr>
+                        <tr>
+                            <td colspan="5" style="text-align: center; padding: 20px; color: #999;">No expenses recorded yet.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div style="margin-top: 20px; border-top: 1px solid #ccc; padding-top: 16px;">
+                    <h3>+ Add New Expense</h3>
+                    <form>
+                        <div>
+                            <input type="text" name="description" placeholder="Payment Description (e.g. Teacher Salary, Server Cost)" required style="display: block; width: 100%; padding: 8px; margin-bottom: 8px;">
+                            <input type="number" name="amount" placeholder="Amount in BDT" required style="display: block; width: 100%; padding: 8px; margin-bottom: 8px;">
+                            <input type="date" name="date" required style="display: block; width: 100%; padding: 8px; margin-bottom: 8px;">
+                            <select name="paymentMethod" required style="display: block; width: 100%; padding: 8px; margin-bottom: 8px;">
+                                <option value="">Select Payment Method</option>
+                                <option>Bkash</option>
+                                <option>Nagad</option>
+                                <option>Rocket</option>
+                                <option>Bank Transfer</option>
+                                <option>Cash</option>
+                            </select>
+                            <input type="text" name="transactionId" placeholder="Transaction ID" required style="display: block; width: 100%; padding: 8px; margin-bottom: 8px;">
+                            <button type="submit" style="padding: 8px 16px; background: #2563eb; color: white; border: none; border-radius: 4px; cursor: pointer;">Record Expense</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <div>&copy; 2026 DoubtDesk. All rights reserved.</div>
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

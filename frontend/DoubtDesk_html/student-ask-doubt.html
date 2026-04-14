@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask a Doubt - DoubtDesk</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <a href="index.html">
+                    <img src="../assets/logo.png" alt="DoubtDesk logo" width="40" height="40">
+                    <span>DoubtDesk</span>
+                </a>
+            </div>
+            <div>
+                <a href="student-dashboard.html">Dashboard</a>
+                <a href="student-question-history.html">Q&A History</a>
+                <a href="student-profile.html">Profile</a>
+                <a href="index.html">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div>
+                <h2>Ask a Doubt</h2>
+                <form>
+                    <input type="text" name="title" placeholder="Question title" required>
+                    <textarea name="description" rows="5" placeholder="Question description" required></textarea>
+                    
+                    <div style="border: 1px dashed #ccc; padding: 16px; border-radius: 8px; margin: 24px 0;">
+                        <p style="font-weight: 600; font-size: 14px;">Attachments (Optional)</p>
+                        <div>
+                            <div>
+                                <label style="font-size: 13px;">📸 Attach Image</label>
+                                <input type="file" name="image" accept="image/*">
+                            </div>
+                            <div>
+                                <label style="font-size: 13px;">🎤 Attach Voice Note</label>
+                                <input type="file" name="voice" accept="audio/*">
+                            </div>
+                            <div>
+                                <label style="font-size: 13px;">📄 Attach PDF Document</label>
+                                <input type="file" name="document" accept=".pdf">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit">Post Question</button>
+                    <div id="message"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <div>&copy; 2026 DoubtDesk. All rights reserved.</div>
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

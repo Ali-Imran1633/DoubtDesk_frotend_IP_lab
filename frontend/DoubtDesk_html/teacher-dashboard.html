@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard - DoubtDesk</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <a href="index.html">
+                    <img src="../assets/logo.png" alt="DoubtDesk logo" width="40" height="40">
+                    <span>DoubtDesk</span>
+                </a>
+            </div>
+            <div>
+                <a href="teacher-dashboard.html">Dashboard</a>
+                <a href="teacher-solved.html">Solved Questions</a>
+                <a href="teacher-profile.html">Profile</a>
+                <a href="index.html">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div style="border: 1px solid #ccc; border-radius: 8px; padding: 24px;">
+                <h2>Pending Questions</h2>
+                <table border="1" style="width: 100%;">
+                    <thead>
+                        <tr>
+                            <th>Question</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Newton's Law confusion</td>
+                            <td>Need derivation of F=ma.</td>
+                            <td><span style="background: #fef3c7; padding: 4px 8px; border-radius: 4px;">pending</span></td>
+                            <td><a href="teacher-solve.html">Solve</a></td>
+                        </tr>
+                        <tr>
+                            <td colspan="4" style="text-align: center; padding: 20px; color: #999;">No pending questions assigned.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <div>&copy; 2026 DoubtDesk. All rights reserved.</div>
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

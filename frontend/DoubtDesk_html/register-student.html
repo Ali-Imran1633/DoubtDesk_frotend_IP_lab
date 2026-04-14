@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - DoubtDesk</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <a href="index.html">
+                    <img src="../assets/logo.png" alt="DoubtDesk logo" width="40" height="40">
+                    <span>DoubtDesk</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <div>
+                <h2>Student Registration</h2>
+                <form>
+                    <input type="text" name="name" placeholder="Enter your name" required>
+                    <input type="text" name="institute" placeholder="Enter your institute's name" required>
+                    <select name="levelOfStudy" required>
+                        <option value="">Select Study Level</option>
+                        <option>SSC</option>
+                        <option>HSC</option>
+                        <option>Admission</option>
+                    </select>
+                    <input type="email" name="email" placeholder="Enter your email address" required>
+                    <input type="password" name="password" placeholder="Enter password" required>
+                    <input type="password" name="confirmPassword" placeholder="Confirm password" required>
+                    <button type="submit">Submit</button>
+                    <div id="message"></div>
+                </form>
+                <p>Already have an account? <a href="login-student.html">Login now.</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <div>&copy; 2026 DoubtDesk. All rights reserved.</div>
+            <div>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
